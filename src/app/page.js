@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { useAnimation, motion } from "framer-motion";
-import aboutIcon from "/public/images/charity-01.png"
 import Header from "@/components/Header";
 
 const fadeUp = {
@@ -18,7 +17,7 @@ const stagger = {
 };
 
 const stats = [
-  { number: "2+", label: "Events Held" },
+  { number: "5+", label: "Events Held" },
   { number: "500+", label: "Lives Impacted" },
   { number: "2", label: "States Reached" },
   { number: "100%", label: "Volunteer Driven" },
@@ -205,7 +204,7 @@ export default function Home() {
           </motion.div>
           <motion.div variants={fadeUp} className="w-full md:w-[28rem] aspect-square relative z-10 flex-shrink-0">
             <Image
-              src={aboutIcon}
+              src="/images/charity-01.png"
               fill
               className="object-contain p-8 md:p-0"
               alt="about icon"

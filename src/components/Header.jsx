@@ -33,7 +33,7 @@ export default function Header() {
                 <Link href="/">About us</Link>
                 <Link href="/involve">Get involved</Link>
                 <Link href="/">Projects</Link>
-                <Link href="/" className="bg-neutral-900 font-bold text-white p-2 rounded-lg">Donate</Link>
+                <Link href="/donate" className="bg-neutral-900 font-bold text-white p-2 rounded-lg">Donate</Link>
               </div>
               <div className="md:hidden">
                 <button
@@ -76,7 +76,7 @@ export default function Header() {
                 <Link href="/" className="block text-neutral-900 hover:bg-gray-200 rounded-md px-3 py-2">
                   Projects
                 </Link>
-                <Link href="/" className="block text-neutral-900 font-bold hover:bg-gray-200 rounded-md px-3 py-2">
+                <Link href="/donate" className="block text-neutral-900 font-bold hover:bg-gray-200 rounded-md px-3 py-2">
                   Donate
                 </Link>
               </div>
